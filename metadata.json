@@ -1,0 +1,7 @@
+{
+  "name": "SnapDojo",
+  "description": "A Cyberpunk-themed visual learning assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
